@@ -218,9 +218,9 @@ export function HeroSection() {
                 <Image
                   src="/hero-.png"
                   alt="Brain2 Interface"
-                  width={700}
-                  height={700}
-                  className="relative z-10 drop-shadow-2xl object-contain scale-110 md:scale-125 lg:scale-150 transform-gpu"
+                  width={800}
+                  height={800}
+                  className="relative z-10 drop-shadow-2xl object-contain scale-[1.5] md:scale-[1.65] lg:scale-[2] transform-gpu"
                   priority
                 />
               </motion.div>

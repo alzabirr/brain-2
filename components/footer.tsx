@@ -3,6 +3,7 @@
 import { motion, useInView, Variants } from "framer-motion"
 import { useState, useRef } from "react"
 import Link from "next/link"
+import Image from "next/image"
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -197,10 +198,13 @@ export function Footer() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 17 }}
           >
-            <span className="text-xl font-black">
-              <span className="text-white">Brain</span>
-              <span className="text-[#AFFF00]">2</span>
-            </span>
+            <Image
+              src="/logo.png"
+              alt="Brain 2 Logo"
+              width={40}
+              height={20}
+              className="object-contain"
+            />
           </motion.div>
 
           <p className="text-white/40 font-mono text-xs">© 2026 Brain2. All rights reserved.</p>
@@ -224,7 +228,7 @@ export function Footer() {
             }
             transition={{ duration: 0.5 }}
           >
-            made with intelligence
+            made by Enyx Digital
           </motion.p>
         </motion.div>
       </div>
