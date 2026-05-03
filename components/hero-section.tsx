@@ -220,7 +220,7 @@ export function HeroSection() {
                   alt="Brain2 Interface"
                   width={700}
                   height={700}
-                  className="relative z-10 drop-shadow-2xl object-contain scale-[1.3] md:scale-[1.6] lg:scale-[2] xl:scale-[2.2] transform-gpu"
+                  className="relative z-10 drop-shadow-2xl object-contain scale-110 md:scale-125 lg:scale-150 transform-gpu"
                   priority
                 />
               </motion.div>
